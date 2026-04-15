@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+networkx
+python-multipart
+langchain
+langchain-groq
+pandas
+faker
